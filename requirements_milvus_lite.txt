@@ -1,0 +1,10 @@
+streamlit
+torch
+torchvision
+transformers
+Pillow
+numpy
+click
+pymilvus>=2.3.0
+milvus>=2.3.0
+scikit-learn 
