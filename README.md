@@ -1,4 +1,4 @@
-# 🚀 Milvus Lite 图像搜索项目
+# 🚀 多模态检索项目 (基于Milvus Lite向量数据库) 
 
 本项目是一个基于 Milvus Lite 的轻量级图像搜索系统。与需要 Docker 的标准 Milvus 不同，Milvus Lite 可以直接在 Python 环境中运行，极大地简化了部署和开发过程。
 
@@ -105,4 +105,5 @@
   如果 `8669` 端口被占用，可以在启动时指定新端口：
   `streamlit run app_milvus_lite.py --server.port <new_port>`
 - **图像文件找不到**:
+
   请检查 `1_generate_embeddings.sh` 中设置的图像路径是否正确。 
