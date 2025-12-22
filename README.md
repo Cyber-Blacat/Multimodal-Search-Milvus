@@ -1,4 +1,4 @@
-# 🌟 Multi-Modal Retrieval Project (Based on Milvus Lite Vector Database)
+#  Multi-Modal Retrieval Project (Image search by image/text, Based on Milvus Lite)
 
 > 🌐 **Language**: [English](README.md) | [中文](README-zh.md)
 
@@ -114,4 +114,5 @@ After configuration, run the first script:
 ---
 
 > **Note**: For the Chinese version of this documentation, please see [README-zh.md](README-zh.md).  
+
 > 注意：本文档的中文版请参见 [README-zh.md](README-zh.md)。
